@@ -4,7 +4,7 @@ We have decided on having 3 differing services. All of them communicating with e
 - Processing
 - GUI
 
-## Image / Camera
+## Image
 The camera sends images to the processing service.
 
 ## Processing
