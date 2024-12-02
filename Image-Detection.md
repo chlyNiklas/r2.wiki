@@ -6,6 +6,7 @@ These 3 parameters are known, we can check if there are any spots on the image t
 But we don't want to check for 100% hits, there must be a margin for error. We can calculate the physical
 size of one Pixel using the height and the camera field of View.
 
+# Possible Functions from OpenCV
 
 ## Template Matching
 
